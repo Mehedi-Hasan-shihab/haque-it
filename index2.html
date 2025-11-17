@@ -1,0 +1,382 @@
+
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>HAQUE IT CENTRE LIMITED — Madhupur, Tangail</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Merienda&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root{
+  --accent: #176f6b;
+  --accent-2:#2ec1ac;
+  --muted:#6c757d;
+  --bg-dark:#0f1720;
+  --text-dark:#ecf0f1;
+}
+
+/* Base */
+body{
+  font-family: 'Poppins', sans-serif;
+  color:#222;
+  background:#fff;
+  transition: background .25s, color .25s;
+}
+a { text-decoration:none; }
+.container-lg { max-width:1140px; }
+
+/* Navbar */
+.navbar { background:#fff; }
+.navbar-brand { font-family:'Merienda', cursive; color:var(--accent); font-size:1.35rem; }
+.navbar .nav-link { color:#333; }
+.navbar .nav-link.active { font-weight:600; color:var(--accent); }
+
+/* Hero */
+.hero {
+  min-height:72vh;
+  display:flex;
+  align-items:center;
+  background: linear-gradient(0deg, rgba(0,0,0,0.28), rgba(0,0,0,0.28)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  color:#fff;
+}
+.hero h1 { font-family:'Merienda', cursive; font-size:2.6rem; letter-spacing:.4px; }
+.hero p.lead { font-size:1.05rem; opacity:.95; }
+
+/* Cards / Services */
+.service-card, .project-card {
+  border-radius:12px;
+  box-shadow:0 8px 30px rgba(12,20,30,0.06);
+  background:#fff;
+  overflow:hidden;
+}
+.service-card .card-body{min-height:160px;}
+.service-icon {
+  width:64px;height:64px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent-2),var(--accent));color:#fff;font-size:1.4rem;
+}
+
+/* Projects grid */
+.project-card img{ height:200px; object-fit:cover; width:100%; display:block; }
+.project-card .card-body { display:flex; flex-direction:column; gap:.6rem; }
+.view-btn { margin-top:auto; border-radius:999px; padding:8px 18px; background:var(--accent); color:#fff; }
+
+/* Testimonials */
+.testimonial { background:#fff; padding:24px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.06); }
+
+/* Contact */
+.form-control { border-radius:10px; }
+
+/* Footer */
+footer{ background:#f8f9fa; padding:26px 0; color:#555; }
+
+/* Utilities */
+.text-accent { color:var(--accent); }
+.mb-8 { margin-bottom:3rem; }
+
+/* Dark mode */
+.dark-mode{ background:var(--bg-dark); color:var(--text-dark); }
+.dark-mode .navbar, .dark-mode footer{ background:#071217 !important; color:var(--text-dark); }
+.dark-mode .navbar .nav-link{ color: #cdd6da !important; }
+.dark-mode .service-card, .dark-mode .project-card, .dark-mode .testimonial{ background:#0d1416; color:#d7e3e2; box-shadow:none; border:1px solid rgba(255,255,255,0.03);}
+.dark-mode .view-btn{ background:var(--accent-2); }
+
+/* Responsive tweaks */
+@media (max-width:576px){
+  .hero h1{ font-size:1.75rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+  <div class="container container-lg">
+    <a class="navbar-brand" href="#">HAQUE IT CENTRE</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navmenu">
+      <ul class="navbar-nav ms-auto me-3">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <button class="btn btn-sm me-2 custom-bg text-white" id="modeToggle" aria-label="Toggle dark mode"><i class="bi bi-moon"></i></button>
+      <a href="#contact" class="btn btn-outline-primary btn-sm">Enroll / Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero">
+  <div class="container container-lg text-center">
+    <h1 class="mb-3">HAQUE IT CENTRE LIMITED</h1>
+    <p class="lead mb-4">Professional IT training, web development, networking & tech support — empowering Madhupur, Tangail with modern skills.</p>
+    <div>
+      <a href="#services" class="btn btn-lg custom-bg me-2">Our Services</a>
+      <a href="#projects" class="btn btn-lg btn-outline-light">View Projects</a>
+    </div>
+  </div>
+</header>
+
+<main class="mt-5">
+
+  <!-- About -->
+  <section class="py-5">
+    <div class="container container-lg">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <img src="https://images.unsplash.com/photo-1584697964154-0d6c9f0b0f0f?auto=format&fit=crop&w=1200&q=80" alt="About" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-lg-6">
+          <h2 class="fw-bold">About Haque IT Centre</h2>
+          <p class="mb-3 text-muted">Haque IT Centre Limited is a leading IT training & service provider in Madhupur, Tangail. We provide professional courses, web and app development, networking solutions, and hands-on project work to help students and businesses succeed.</p>
+          <ul class="list-unstyled">
+            <li>• Certified trainers with industry experience</li>
+            <li>• Practical classes and live projects</li>
+            <li>• Career guidance and placement support</li>
+          </ul>
+          <div class="mt-3">
+            <a href="#contact" class="btn btn-sm custom-bg text-white me-2">Get In Touch</a>
+            <a href="#projects" class="btn btn-sm btn-outline-secondary">See Projects</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-5 bg-light">
+    <div class="container container-lg">
+      <div class="text-center mb-5">
+        <h3 class="fw-bold">Our Services</h3>
+        <p class="text-muted">Training, development and IT services tailored for students and local businesses.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card p-3 h-100 d-flex flex-column">
+            <div class="d-flex gap-3 align-items-start">
+              <div class="service-icon"><i class="bi bi-laptop"></i></div>
+              <div>
+                <h5 class="mb-1">Computer Training</h5>
+                <p class="mb-0 text-muted">Basic to advanced PC courses, MS Office, keyboarding & IT fundamentals.</p>
+              </div>
+            </div>
+            <div class="mt-3"><a class="small text-accent" href="#contact">Enroll now →</a></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card p-3 h-100 d-flex flex-column">
+            <div class="d-flex gap-3 align-items-start">
+              <div class="service-icon"><i class="bi bi-code-slash"></i></div>
+              <div>
+                <h5 class="mb-1">Web Development</h5>
+                <p class="mb-0 text-muted">HTML/CSS/JS, PHP & MySQL, Laravel — projects and real world apps.</p>
+              </div>
+            </div>
+            <div class="mt-3"><a class="small text-accent" href="#projects">View projects →</a></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card p-3 h-100 d-flex flex-column">
+            <div class="d-flex gap-3 align-items-start">
+              <div class="service-icon"><i class="bi bi-hdd-network"></i></div>
+              <div>
+                <h5 class="mb-1">Networking</h5>
+                <p class="mb-0 text-muted">LAN, router setup, CCTV, Wi-Fi solutions and maintenance.</p>
+              </div>
+            </div>
+            <div class="mt-3"><a class="small text-accent" href="#contact">Request service →</a></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card p-3 h-100 d-flex flex-column">
+            <div class="d-flex gap-3 align-items-start">
+              <div class="service-icon"><i class="bi bi-life-preserver"></i></div>
+              <div>
+                <h5 class="mb-1">Tech Support</h5>
+                <p class="mb-0 text-muted">PC repair, software installation, troubleshooting & remote help.</p>
+              </div>
+            </div>
+            <div class="mt-3"><a class="small text-accent" href="#contact">Get support →</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects / Portfolio -->
+  <section id="projects" class="py-5">
+    <div class="container container-lg">
+      <div class="text-center mb-5">
+        <h3 class="fw-bold">Selected Projects</h3>
+        <p class="text-muted">Real projects built by our students & team.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card card h-100 d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1526378727763-8f26a6a1e4c8?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="">
+            <div class="card-body d-flex flex-column">
+              <div>
+                <h5 class="card-title">Local School Website</h5>
+                <p class="card-text text-muted">Complete website for a local school with admin panel and events module.</p>
+              </div>
+              <a class="view-btn align-self-start mt-3" href="#">View</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card card h-100 d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="">
+            <div class="card-body d-flex flex-column">
+              <div>
+                <h5 class="card-title">Small Business POS</h5>
+                <p class="card-text text-muted">Inventory & sales system built with PHP/MySQL for a local shop.</p>
+              </div>
+              <a class="view-btn align-self-start mt-3" href="#">View</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card card h-100 d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1581092918368-8f9b1d12f4b9?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="">
+            <div class="card-body d-flex flex-column">
+              <div>
+                <h5 class="card-title">Student Portal</h5>
+                <p class="card-text text-muted">Student registration, course management and project submission system.</p>
+              </div>
+              <a class="view-btn align-self-start mt-3" href="#">View</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-5 bg-light">
+    <div class="container container-lg">
+      <div class="text-center mb-4">
+        <h3 class="fw-bold">What Students Say</h3>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6">
+          <div class="testimonial">
+            <p class="mb-1">"Great trainers, practical work and real projects helped me land a job. Highly recommended!"</p>
+            <small class="text-muted">— Rakib, Web Dev Batch 2024</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5">
+    <div class="container container-lg">
+      <div class="text-center mb-4">
+        <h3 class="fw-bold">Contact & Enroll</h3>
+        <p class="text-muted">Reach us for training, projects, or IT services.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <!-- Web3Forms contact form -->
+          <form method="POST" action="https://api.web3forms.com/submit">
+            <input type="hidden" name="access_key" value="REPLACE_WITH_YOUR_WEB3FORMS_KEY">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <input class="form-control" name="name" placeholder="Your name" required>
+              </div>
+              <div class="col-md-6">
+                <input class="form-control" type="email" name="email" placeholder="Your email" required>
+              </div>
+            </div>
+            <div class="mt-3">
+              <input class="form-control" name="subject" placeholder="Subject (course / service)">
+            </div>
+            <div class="mt-3">
+              <textarea class="form-control" name="message" rows="6" placeholder="Your message" required></textarea>
+            </div>
+            <div class="mt-3 d-flex gap-2">
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <button class="btn btn-outline-secondary" type="reset">Reset</button>
+            </div>
+          </form>
+
+          <div class="mt-4">
+            <h6 class="mb-1">Visit Us</h6>
+            <p class="mb-1">HAQUE IT CENTRE LIMITED, Madhupur, Tangail, Bangladesh</p>
+            <p class="mb-0"><i class="bi bi-telephone-fill"></i> +880 1XXX XXXXXXX</p>
+            <p class="mb-0"><i class="bi bi-envelope-fill"></i> info@haqueit.com</p>
+            <div class="mt-2">
+              <a href="#" class="me-2 text-decoration-none text-accent"><i class="bi bi-facebook fs-4"></i></a>
+              <a href="#" class="me-2 text-decoration-none text-accent"><i class="bi bi-instagram fs-4"></i></a>
+              <a href="#" class="me-2 text-decoration-none text-accent"><i class="bi bi-youtube fs-4"></i></a>
+              <a href="#" class="me-2 text-decoration-none text-accent"><i class="bi bi-linkedin fs-4"></i></a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-lg-6">
+          <h6 class="mb-3">Our Location</h6>
+          <div class="ratio ratio-16x9 rounded overflow-hidden">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3648.123456!2d90.123456!3d24.123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fxxxxxxxxxxxxxxx%3A0xabcdef123456789!2sMadhupur!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="mt-5">
+  <div class="container text-center">
+    <p class="mb-1">&copy; 2025 HAQUE IT CENTRE LIMITED — Madhupur, Tangail</p>
+    <small class="text-muted">Designed by Haque IT Centre</small>
+  </div>
+</footer>
+
+<!-- Bootstrap scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // Dark mode toggle with localStorage
+  const toggleBtn = document.getElementById('modeToggle');
+  function setDark(d){
+    document.body.classList.toggle('dark-mode', d);
+    const ic = toggleBtn.querySelector('i');
+    if(ic){ ic.classList.toggle('bi-moon', !d); ic.classList.toggle('bi-sun', d); }
+    try { localStorage.setItem('hait_dark', d ? '1' : '0'); } catch(e){}
+  }
+  const saved = localStorage.getItem('hait_dark');
+  setDark(saved === '1');
+
+  if(toggleBtn){
+    toggleBtn.addEventListener('click', ()=> setDark(!document.body.classList.contains('dark-mode')));
+  }
+</script>
+</body>
+</html>
